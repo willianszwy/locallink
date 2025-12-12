@@ -1,0 +1,23 @@
+# Build output
+build/
+DerivedData/
+
+# Xcode
+*.xcuserstate
+*.xcuserdatad
+*.xcscmblueprint
+xcuserdata/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
